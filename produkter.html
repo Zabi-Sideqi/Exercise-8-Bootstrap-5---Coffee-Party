@@ -1,11 +1,377 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Kaffeparty AB – Våra kaffemaskiner och kaffeparty-paket för företag och privatpersoner.">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+          crossorigin="anonymous">
+
+    <link rel="stylesheet" href="style.css">
+    <title>Kaffeparty AB – Produkter</title>
 </head>
 <body>
-    
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand text-warning" href="index.html">☕ Kaffeparty AB</a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Växla navigering">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link text-warning" href="index.html">Index</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-warning active" href="produkter.html" aria-current="page">Produkter</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-warning" href="omoss.html">Om Oss</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1>Våra Produkter</h1>
+        <p>Kaffemaskiner och kaffeparty-event för företag och privatpersoner.</p>
+    </header>
+
+    <main>
+        <section class="container my-5">
+            <h2 class="text-center section-rubrik">Kaffemaskiner</h2>
+
+            <div class="row g-4 mt-2">
+
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100">
+                        <div id="coffeePro100Carousel" class="carousel slide carousel-fade product-carousel" data-bs-ride="carousel">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#coffeePro100Carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Bild 1"></button>
+                                <button type="button" data-bs-target="#coffeePro100Carousel" data-bs-slide-to="1" aria-label="Bild 2"></button>
+                                <button type="button" data-bs-target="#coffeePro100Carousel" data-bs-slide-to="2" aria-label="Bild 3"></button>
+                            </div>
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="https://images.unsplash.com/photo-1587049016823-69ef9d68bd44?w=400&h=250&fit=crop" class="d-block w-100 card-img-top" alt="Coffee Pro 100 kaffemaskin">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=250&fit=crop" class="d-block w-100 card-img-top" alt="Coffee Pro 100 från sidan">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=250&fit=crop" class="d-block w-100 card-img-top" alt="Coffee Pro 100 i kontorsmiljö">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#coffeePro100Carousel" data-bs-slide="prev" aria-label="Föregående bild">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#coffeePro100Carousel" data-bs-slide="next" aria-label="Nästa bild">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Coffee Pro 100</h5>
+                            <p class="card-text">Perfekt för mindre kontor med upp till 10 anställda.</p>
+                            <p class="pris-text mt-auto">Pris: 4 995 kr</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100">
+                        <div id="coffeePro200Carousel" class="carousel slide carousel-fade product-carousel" data-bs-ride="carousel">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#coffeePro200Carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Bild 1"></button>
+                                <button type="button" data-bs-target="#coffeePro200Carousel" data-bs-slide-to="1" aria-label="Bild 2"></button>
+                                <button type="button" data-bs-target="#coffeePro200Carousel" data-bs-slide-to="2" aria-label="Bild 3"></button>
+                            </div>
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=400&h=250&fit=crop" class="d-block w-100 card-img-top" alt="Coffee Pro 200 kaffemaskin">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&h=250&fit=crop" class="d-block w-100 card-img-top" alt="Coffee Pro 200 med kaffekopp">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=400&h=250&fit=crop" class="d-block w-100 card-img-top" alt="Coffee Pro 200 i köksmiljö">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#coffeePro200Carousel" data-bs-slide="prev" aria-label="Föregående bild">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#coffeePro200Carousel" data-bs-slide="next" aria-label="Nästa bild">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Coffee Pro 200</h5>
+                            <p class="card-text">Kompakt modell med snabb bryggning och tyst motor.</p>
+                            <p class="pris-text mt-auto">Pris: 5 995 kr</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100">
+                        <div id="coffeePro300Carousel" class="carousel slide carousel-fade product-carousel" data-bs-ride="carousel">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#coffeePro300Carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Bild 1"></button>
+                                <button type="button" data-bs-target="#coffeePro300Carousel" data-bs-slide-to="1" aria-label="Bild 2"></button>
+                                <button type="button" data-bs-target="#coffeePro300Carousel" data-bs-slide-to="2" aria-label="Bild 3"></button>
+                            </div>
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="https://images.unsplash.com/photo-1521302080334-4bebac2763a6?w=400&h=250&fit=crop" class="d-block w-100 card-img-top" alt="Coffee Pro 300 kaffemaskin">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&h=250&fit=crop" class="d-block w-100 card-img-top" alt="Coffee Pro 300 och kaffe">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=250&fit=crop" class="d-block w-100 card-img-top" alt="Coffee Pro 300 serverar kaffe">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#coffeePro300Carousel" data-bs-slide="prev" aria-label="Föregående bild">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#coffeePro300Carousel" data-bs-slide="next" aria-label="Nästa bild">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Coffee Pro 300</h5>
+                            <p class="card-text">Passar medelstora arbetsplatser med hög kaffeförbrukning.</p>
+                            <p class="pris-text mt-auto">Pris: 6 995 kr</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100">
+                        <div id="coffeePro400Carousel" class="carousel slide carousel-fade product-carousel" data-bs-ride="carousel">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#coffeePro400Carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Bild 1"></button>
+                                <button type="button" data-bs-target="#coffeePro400Carousel" data-bs-slide-to="1" aria-label="Bild 2"></button>
+                                <button type="button" data-bs-target="#coffeePro400Carousel" data-bs-slide-to="2" aria-label="Bild 3"></button>
+                            </div>
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=400&h=250&fit=crop" class="d-block w-100 card-img-top" alt="Coffee Pro 400 kaffemaskin">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=400&h=250&fit=crop" class="d-block w-100 card-img-top" alt="Coffee Pro 400 brygger espresso">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=400&h=250&fit=crop" class="d-block w-100 card-img-top" alt="Coffee Pro 400 i café">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#coffeePro400Carousel" data-bs-slide="prev" aria-label="Föregående bild">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#coffeePro400Carousel" data-bs-slide="next" aria-label="Nästa bild">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Coffee Pro 400</h5>
+                            <p class="card-text">Större vattentank, modern design och lättskött.</p>
+                            <p class="pris-text mt-auto">Pris: 7 495 kr</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100">
+                        <div id="coffeePro500Carousel" class="carousel slide carousel-fade product-carousel" data-bs-ride="carousel">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#coffeePro500Carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Bild 1"></button>
+                                <button type="button" data-bs-target="#coffeePro500Carousel" data-bs-slide-to="1" aria-label="Bild 2"></button>
+                                <button type="button" data-bs-target="#coffeePro500Carousel" data-bs-slide-to="2" aria-label="Bild 3"></button>
+                            </div>
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?w=400&h=250&fit=crop" class="d-block w-100 card-img-top" alt="Coffee Pro 500 kaffemaskin">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://images.unsplash.com/photo-1610889556528-9a770e32642f?w=400&h=250&fit=crop" class="d-block w-100 card-img-top" alt="Coffee Pro 500 och espressokoppar">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=250&fit=crop" class="d-block w-100 card-img-top" alt="Coffee Pro 500 i kontorsmiljö">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#coffeePro500Carousel" data-bs-slide="prev" aria-label="Föregående bild">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#coffeePro500Carousel" data-bs-slide="next" aria-label="Nästa bild">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Coffee Pro 500</h5>
+                            <p class="card-text">För större kontor med hög och kontinuerlig kaffeförbrukning.</p>
+                            <p class="pris-text mt-auto">Pris: 8 995 kr</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100">
+                        <div id="coffeePro600Carousel" class="carousel slide carousel-fade product-carousel" data-bs-ride="carousel">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#coffeePro600Carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Bild 1"></button>
+                                <button type="button" data-bs-target="#coffeePro600Carousel" data-bs-slide-to="1" aria-label="Bild 2"></button>
+                                <button type="button" data-bs-target="#coffeePro600Carousel" data-bs-slide-to="2" aria-label="Bild 3"></button>
+                            </div>
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="https://images.unsplash.com/photo-1611854779393-1b2da9d400fe?w=400&h=250&fit=crop" class="d-block w-100 card-img-top" alt="Coffee Pro 600 premium kaffemaskin">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=250&fit=crop" class="d-block w-100 card-img-top" alt="Coffee Pro 600 serverar kaffe">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=400&h=250&fit=crop" class="d-block w-100 card-img-top" alt="Coffee Pro 600 i modern miljö">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#coffeePro600Carousel" data-bs-slide="prev" aria-label="Föregående bild">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#coffeePro600Carousel" data-bs-slide="next" aria-label="Nästa bild">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Coffee Pro 600</h5>
+                            <p class="card-text">Premium-modell med flera specialdrycker – latte, cappuccino m.m.</p>
+                            <p class="pris-text mt-auto">Pris: 9 995 kr</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="sektions-divider">
+
+        <section class="container my-5">
+            <h2 class="text-center section-rubrik">Kaffeparty</h2>
+
+            <div class="row g-4 mt-2">
+                <div class="col-md-6">
+                    <div class="card h-100">
+                        <div id="companyPartyCarousel" class="carousel slide carousel-fade custom-carousel" data-bs-ride="carousel">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#companyPartyCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Bild 1"></button>
+                                <button type="button" data-bs-target="#companyPartyCarousel" data-bs-slide-to="1" aria-label="Bild 2"></button>
+                                <button type="button" data-bs-target="#companyPartyCarousel" data-bs-slide-to="2" aria-label="Bild 3"></button>
+                            </div>
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=600&h=350&fit=crop" class="d-block w-100 card-img-top" alt="Kaffeparty för företag">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5?w=600&h=350&fit=crop" class="d-block w-100 card-img-top" alt="Kollegor på kaffe-event">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=350&fit=crop" class="d-block w-100 card-img-top" alt="Teamaktivitet med kaffe">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#companyPartyCarousel" data-bs-slide="prev" aria-label="Föregående bild">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#companyPartyCarousel" data-bs-slide="next" aria-label="Nästa bild">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+
+                        <div class="card-body">
+                            <h3 class="card-title">Företag</h3>
+                            <p class="card-text">
+                                Våra kaffeparty för företag är ett uppskattat sätt att samla
+                                kollegor och kunder kring en gemensam smakupplevelse.
+                                Vi presenterar flera kaffesorter, berättar om deras ursprung
+                                och låter deltagarna prova kaffe tillsammans med mörk choklad.
+                            </p>
+                            <p class="card-text">
+                                Eventet passar både mindre kontor och större företag som vill
+                                skapa en trevlig aktivitet – oavsett om det är AW, teambuilding
+                                eller ett kundmöte.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card h-100">
+                        <div id="privatePartyCarousel" class="carousel slide carousel-fade custom-carousel" data-bs-ride="carousel">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#privatePartyCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Bild 1"></button>
+                                <button type="button" data-bs-target="#privatePartyCarousel" data-bs-slide-to="1" aria-label="Bild 2"></button>
+                                <button type="button" data-bs-target="#privatePartyCarousel" data-bs-slide-to="2" aria-label="Bild 3"></button>
+                            </div>
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="https://images.unsplash.com/photo-1529892485617-25f63cd7b1e9?w=600&h=350&fit=crop" class="d-block w-100 card-img-top" alt="Kaffeparty för privatpersoner">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?w=600&h=350&fit=crop" class="d-block w-100 card-img-top" alt="Vänner samlas över kaffe">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="https://images.unsplash.com/photo-1517231925375-bf2cb42917a5?w=600&h=350&fit=crop" class="d-block w-100 card-img-top" alt="Privat kaffeträff">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#privatePartyCarousel" data-bs-slide="prev" aria-label="Föregående bild">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#privatePartyCarousel" data-bs-slide="next" aria-label="Nästa bild">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+
+                        <div class="card-body">
+                            <h3 class="card-title">Privatpersoner</h3>
+                            <p class="card-text">
+                                För privatpersoner erbjuder vi kaffeparty som passar
+                                födelsedagar, familjeträffar och andra sociala tillfällen.
+                                Våra kaffeexperter guidar gästerna genom olika smaker
+                                och hjälper dem att hitta sina personliga favoriter.
+                            </p>
+                            <p class="card-text">
+                                Efter provsmakningen finns möjlighet att köpa kaffe,
+                                tillbehör och utvalda produkter direkt på plats –
+                                ett perfekt minne att ta med hem.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <p>© 2026 Kaffeparty AB – Alla rättigheter förbehållna</p>
+        <p>Webmaster: Sideqi</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
 </body>
 </html>

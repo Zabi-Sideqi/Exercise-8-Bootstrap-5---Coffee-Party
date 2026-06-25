@@ -1,11 +1,148 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Kaffeparty AB – Lär känna oss och kontakta vårt team.">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+          crossorigin="anonymous">
+
+    <link rel="stylesheet" href="style.css">
+    <title>Kaffeparty AB – Om Oss</title>
 </head>
 <body>
-    
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand text-warning" href="index.html">☕ Kaffeparty AB</a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Växla navigering">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link text-warning" href="index.html">Index</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-warning" href="produkter.html">Produkter</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-warning active" href="omoss.html" aria-current="page">Om Oss</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1>Om Oss</h1>
+        <p>Lär känna Kaffeparty AB och vårt engagerade team.</p>
+    </header>
+
+    <main>
+        <section class="container my-5">
+            <div class="row align-items-center g-4">
+                <div class="col-md-6">
+                    <img
+                        src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=400&fit=crop"
+                        class="img-fluid rounded shadow"
+                        alt="Kaffeparty AB – teamet arbetar med kaffe">
+                </div>
+
+                <div class="col-md-6">
+                    <h2 class="section-rubrik">Om Kaffeparty AB</h2>
+                    <p>
+                        Kaffeparty AB är ett modernt företag som specialiserar sig på
+                        kaffe, kaffemaskiner och unika kaffeparty-event. Vårt mål är att
+                        ge både företag och privatpersoner möjlighet att upptäcka nya
+                        smaker och njuta av kaffe av hög kvalitet.
+                    </p>
+                    <p>
+                        Genom personlig service, noggrant utvalda produkter och ett stort
+                        intresse för kaffe vill vi skapa minnesvärda upplevelser för alla
+                        våra kunder. Vi tror att en bra kopp kaffe kan göra skillnad –
+                        i vardagen, på mötet och på festen.
+                    </p>
+                    <p>
+                        Vårt team består av passionerade kaffeexperter med lång erfarenhet
+                        av kaffebranschen. Vi utbildar oss kontinuerligt och håller oss
+                        uppdaterade om de senaste trenderna inom specialty coffee.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="sektions-divider">
+
+        <section class="container my-5">
+    <h2 class="text-center section-rubrik">Kontakta Oss</h2>
+
+    <div class="row g-4 mt-2 justify-content-center">
+        <div class="col-md-6 col-lg-5">
+            <div class="card h-100 text-center kontakt-kort">
+                <img
+                    src="image/Anna.png"
+                    class="card-img-top"
+                    alt="Anna Karlsson – VD på Kaffeparty AB">
+
+                <div class="card-body">
+                    <h3 class="card-title">Anna Karlsson</h3>
+                    <p class="card-text">
+                        <strong class="text-kaffe">VD – Verkställande Direktör</strong>
+                    </p>
+                    <p class="card-text">
+                        📞 <a href="tel:+46701234567" class="text-decoration-none">070-123 45 67</a>
+                    </p>
+                    <p class="card-text mb-0">
+                        ✉️ <a href="mailto:anna@kaffeparty.se" class="text-decoration-none">anna@kaffeparty.se</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-5">
+            <div class="card h-100 text-center kontakt-kort">
+                <img
+                    src="image/Erik.png"
+                    class="card-img-top"
+                    alt="Erik Svensson – HR-ansvarig på Kaffeparty AB">
+
+                <div class="card-body">
+                    <h3 class="card-title">Erik Svensson</h3>
+                    <p class="card-text">
+                        <strong class="text-kaffe">HR-ansvarig</strong>
+                    </p>
+                    <p class="card-text">
+                        📞 <a href="tel:+46709876543" class="text-decoration-none">070-987 65 43</a>
+                    </p>
+                    <p class="card-text mb-0">
+                        ✉️ <a href="mailto:erik@kaffeparty.se" class="text-decoration-none">erik@kaffeparty.se</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <p>© 2026 Kaffeparty AB – Alla rättigheter förbehållna</p>
+        <p>Webmaster: Sideqi</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
 </body>
 </html>
